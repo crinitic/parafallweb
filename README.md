@@ -17,7 +17,7 @@ privacy policy that the Google Play listing links to
 
 - The images in `images/` are made from `assets/branding/` in the game's
   repository (`splash.png` for the logo, `icon.png` for the icons).
-- When the game starts using any data (for example an online leaderboard),
+- When the game starts using data in a new way (beyond the online leaderboard),
   update `privacy.html` and its "Last updated" date **before** that version
   is released.
 - Preview locally with `python3 -m http.server` in this folder, then open
